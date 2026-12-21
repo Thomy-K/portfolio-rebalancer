@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T17:41:22+00:00",
+  "title": "Design System: Trim",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Chart Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Chart Ink",
+        "canonical": "#14304a",
+        "tonalRamp": [
+          "#030c17",
+          "#162636",
+          "#2f4459",
+          "#49647f",
+          "#6985a2",
+          "#8fa8c1",
+          "#b7cce1",
+          "#e2f0ff"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Chart Ink, secondary",
+        "canonical": "#4a6278",
+        "tonalRamp": [
+          "#040c14",
+          "#192633",
+          "#324454",
+          "#4e6478",
+          "#6e859b",
+          "#93a8bb",
+          "#bacbdc",
+          "#e3f0fd"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Chart Ink, quiet",
+        "canonical": "#5d7387",
+        "tonalRamp": [
+          "#050c13",
+          "#1b2631",
+          "#344452",
+          "#506476",
+          "#708598",
+          "#95a8b8",
+          "#bccbd9",
+          "#e4f0fb"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Inner Hairline",
+        "canonical": "#d6e2e9",
+        "tonalRamp": [
+          "#080c0e",
+          "#202629",
+          "#3c4348",
+          "#596368",
+          "#7a848a",
+          "#9ea7ac",
+          "#c3cacf",
+          "#eaeff3"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Panel Hairline",
+        "canonical": "#b4c7d3",
+        "tonalRamp": [
+          "#060c10",
+          "#1d272c",
+          "#38444c",
+          "#54646e",
+          "#75858f",
+          "#99a7b1",
+          "#bfcbd3",
+          "#e7f0f6"
+        ]
+      },
+      "water-1": {
+        "role": "neutral",
+        "displayName": "Shallow Water",
+        "canonical": "#e5eff5",
+        "tonalRamp": [
+          "#090c0e",
+          "#212629",
+          "#3d4347",
+          "#5b6367",
+          "#7b8489",
+          "#9fa6ab",
+          "#c4cace",
+          "#eaeff2"
+        ]
+      },
+      "water-2": {
+        "role": "neutral",
+        "displayName": "Deeper Water",
+        "canonical": "#cfe2ec",
+        "tonalRamp": [
+          "#060c0f",
+          "#1d272b",
+          "#38444a",
+          "#55646c",
+          "#75858e",
+          "#9aa8af",
+          "#bfcbd1",
+          "#e7f0f5"
+        ]
+      },
+      "magenta": {
+        "role": "primary",
+        "displayName": "Chart Magenta",
+        "canonical": "#a3195b",
+        "tonalRamp": [
+          "#1d000b",
+          "#490024",
+          "#761241",
+          "#a52a60",
+          "#cc5081",
+          "#e97da4",
+          "#ffaec8",
+          "#ffe7ee"
+        ]
+      },
+      "magenta-hover": {
+        "role": "primary",
+        "displayName": "Chart Magenta, pressed",
+        "canonical": "#87114a",
+        "tonalRamp": [
+          "#1d000b",
+          "#470524",
+          "#711d41",
+          "#9e3560",
+          "#c45881",
+          "#e283a4",
+          "#ffaec8",
+          "#ffe8ee"
+        ]
+      },
+      "magenta-tint": {
+        "role": "primary",
+        "displayName": "Magenta Wash",
+        "canonical": "#f8e4ee",
+        "tonalRamp": [
+          "#0f090c",
+          "#2b2227",
+          "#4a3e44",
+          "#6c5c64",
+          "#8d7d85",
+          "#afa0a8",
+          "#d2c5cb",
+          "#f5ebf0"
+        ]
+      },
+      "port": {
+        "role": "secondary",
+        "displayName": "Port Red",
+        "canonical": "#b42318",
+        "tonalRamp": [
+          "#1f0000",
+          "#4d0000",
+          "#7c1109",
+          "#ac2a1f",
+          "#d45141",
+          "#f17f6f",
+          "#feb3a7",
+          "#fee9e5"
+        ]
+      },
+      "port-fill": {
+        "role": "secondary",
+        "displayName": "Port Red Fill",
+        "canonical": "#d9534a",
+        "tonalRamp": [
+          "#1f0001",
+          "#4d0104",
+          "#791716",
+          "#a8302b",
+          "#d0554c",
+          "#ed8277",
+          "#ffb3a9",
+          "#fee9e6"
+        ]
+      },
+      "port-tint": {
+        "role": "secondary",
+        "displayName": "Port Red Wash",
+        "canonical": "#fde9e6",
+        "tonalRamp": [
+          "#0f0909",
+          "#2c2321",
+          "#4b3f3d",
+          "#6d5d5b",
+          "#8e7e7b",
+          "#b0a19f",
+          "#d2c6c4",
+          "#f6ecea"
+        ]
+      },
+      "starboard": {
+        "role": "secondary",
+        "displayName": "Starboard Green",
+        "canonical": "#0d7446",
+        "tonalRamp": [
+          "#000f05",
+          "#012e18",
+          "#03502e",
+          "#1c7348",
+          "#449568",
+          "#75b68f",
+          "#a3d8b6",
+          "#d1fae0"
+        ]
+      },
+      "starboard-fill": {
+        "role": "secondary",
+        "displayName": "Starboard Green Fill",
+        "canonical": "#2f9466",
+        "tonalRamp": [
+          "#000f06",
+          "#002e1a",
+          "#024f31",
+          "#0d734b",
+          "#3d966b",
+          "#70b791",
+          "#9fd9b8",
+          "#cffbe1"
+        ]
+      },
+      "starboard-tint": {
+        "role": "secondary",
+        "displayName": "Starboard Green Wash",
+        "canonical": "#dcf1e6",
+        "tonalRamp": [
+          "#060d0a",
+          "#1e2823",
+          "#38463f",
+          "#55665d",
+          "#76877e",
+          "#9aa9a1",
+          "#c0cdc6",
+          "#e7f1ec"
+        ]
+      },
+      "live": {
+        "role": "neutral",
+        "displayName": "Live Price Blue",
+        "canonical": "#2a76a8",
+        "tonalRamp": [
+          "#000c19",
+          "#002840",
+          "#0a466a",
+          "#216794",
+          "#4689b9",
+          "#75acd5",
+          "#a2cff2",
+          "#e1f1fe"
+        ]
+      },
+      "warn": {
+        "role": "neutral",
+        "displayName": "Warning Amber",
+        "canonical": "#7a4f00",
+        "tonalRamp": [
+          "#130900",
+          "#352001",
+          "#5a3a05",
+          "#80581b",
+          "#a47940",
+          "#c39e6e",
+          "#e3c49c",
+          "#ffebd3"
+        ]
+      },
+      "warn-tint": {
+        "role": "neutral",
+        "displayName": "Warning Wash",
+        "canonical": "#fff2d4",
+        "tonalRamp": [
+          "#0f0b03",
+          "#2b2416",
+          "#49412e",
+          "#6b6048",
+          "#8c8168",
+          "#aea48e",
+          "#d0c8b6",
+          "#f4eedf"
+        ]
+      },
+      "stock-1": {
+        "role": "neutral",
+        "displayName": "Stock ink 1",
+        "canonical": "#2e5e8c",
+        "tonalRamp": [
+          "#000c1c",
+          "#0b2640",
+          "#214466",
+          "#39648f",
+          "#5986b3",
+          "#83a9d1",
+          "#adcdee",
+          "#e3f0fe"
+        ]
+      },
+      "stock-2": {
+        "role": "neutral",
+        "displayName": "Stock ink 2",
+        "canonical": "#b26b00",
+        "tonalRamp": [
+          "#150800",
+          "#381e01",
+          "#5f3702",
+          "#8a5203",
+          "#b37121",
+          "#d1985c",
+          "#efbf8f",
+          "#feebd8"
+        ]
+      },
+      "stock-3": {
+        "role": "neutral",
+        "displayName": "Stock ink 3",
+        "canonical": "#6b4c9a",
+        "tonalRamp": [
+          "#100420",
+          "#2c1a45",
+          "#4b346d",
+          "#6c5098",
+          "#8d71bd",
+          "#ae97d9",
+          "#d1bef5",
+          "#f1ebfe"
+        ]
+      },
+      "stock-4": {
+        "role": "neutral",
+        "displayName": "Stock ink 4",
+        "canonical": "#137c72",
+        "tonalRamp": [
+          "#000f0c",
+          "#002c28",
+          "#034d46",
+          "#117067",
+          "#3f9288",
+          "#71b4aa",
+          "#a0d6ce",
+          "#cff9f2"
+        ]
+      },
+      "stock-5": {
+        "role": "neutral",
+        "displayName": "Stock ink 5",
+        "canonical": "#9c4f2b",
+        "tonalRamp": [
+          "#190400",
+          "#401602",
+          "#683015",
+          "#914b2a",
+          "#b66c4b",
+          "#d59377",
+          "#f2bba3",
+          "#ffeae1"
+        ]
+      },
+      "stock-6": {
+        "role": "neutral",
+        "displayName": "Stock ink 6",
+        "canonical": "#46713a",
+        "tonalRamp": [
+          "#020f00",
+          "#142c0d",
+          "#2c4b23",
+          "#466d3b",
+          "#668f5b",
+          "#8db184",
+          "#b5d3ad",
+          "#dff7d9"
+        ]
+      },
+      "stock-7": {
+        "role": "neutral",
+        "displayName": "Stock ink 7",
+        "canonical": "#8a3f6e",
+        "tonalRamp": [
+          "#1a0111",
+          "#3d132e",
+          "#632b4e",
+          "#8b4570",
+          "#b06692",
+          "#ce8eb3",
+          "#edb6d5",
+          "#fee7f3"
+        ]
+      },
+      "stock-8": {
+        "role": "neutral",
+        "displayName": "Stock ink 8",
+        "canonical": "#4f6b7d",
+        "tonalRamp": [
+          "#040c13",
+          "#182731",
+          "#314552",
+          "#4b6576",
+          "#6c8698",
+          "#92a9b8",
+          "#b9ccd9",
+          "#e2f1fb"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "brand": {
+        "displayName": "Brand",
+        "purpose": "\"Trim\" in the top bar only."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Orders panel title."
+      },
+      "heading": {
+        "displayName": "Heading",
+        "purpose": "Chart, Settings and table section heads."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default text and summary rows."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Table numbers, tabular."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Column headers, legend, chart labels, side tags."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Price source line under each price."
+      }
+    },
+    "shadows": [
+      {
+        "name": "menu",
+        "value": "0 8px 28px rgba(20, 48, 74, 0.18)",
+        "purpose": "Floating menu popover only."
+      },
+      {
+        "name": "segmented-thumb",
+        "value": "0 1px 3px rgba(20, 48, 74, 0.16)",
+        "purpose": "Selected segmented option."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 3px #f8e4ee",
+        "purpose": "Focused field."
+      },
+      {
+        "name": "after-mark-knockout",
+        "value": "0 0 0 1.5px #ffffff",
+        "purpose": "Separates the after-orders mark from bars."
+      },
+      {
+        "name": "panel",
+        "value": "none",
+        "purpose": "Panels are flat; hairline border only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "purpose": "All UI transitions."
+      },
+      {
+        "name": "ui-fast",
+        "value": "150ms",
+        "purpose": "Button, field, column dim colour/opacity changes."
+      },
+      {
+        "name": "row-highlight",
+        "value": "120ms",
+        "purpose": "Table row highlight."
+      },
+      {
+        "name": "bar-settle",
+        "value": "220ms",
+        "purpose": "Drift bars and after-orders marks move to new values."
+      },
+      {
+        "name": "spin",
+        "value": "0.9s linear infinite",
+        "purpose": "Refresh spinner."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0ms",
+        "purpose": "All transitions and animations under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow-plan",
+        "value": "1240px"
+      },
+      {
+        "name": "stack",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "720px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action of a panel, e.g. Mark as placed.",
+      "html": "<button class=\"ds-btn-primary\">Mark as placed</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 14px;border:1px solid transparent;border-radius:6px;font-size:14px;font-weight:600;cursor:pointer;transition:background-color 150ms cubic-bezier(0.2,0.8,0.2,1),border-color 150ms cubic-bezier(0.2,0.8,0.2,1);font-family:'Public Sans Variable',system-ui,sans-serif;font-variant-numeric:tabular-nums;background:#a3195b;color:#fff;} .ds-btn-primary:hover{background:#87114a;} .ds-btn-primary:active{background:#87114a;} .ds-btn-primary:focus-visible{outline:2px solid #a3195b;outline-offset:2px;}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Companion action beside the primary, e.g. Copy orders.",
+      "html": "<button class=\"ds-btn-secondary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"8\" y=\"8\" width=\"14\" height=\"14\" rx=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/></svg>Copy orders</button>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 14px;border:1px solid transparent;border-radius:6px;font-size:14px;font-weight:600;cursor:pointer;transition:background-color 150ms cubic-bezier(0.2,0.8,0.2,1),border-color 150ms cubic-bezier(0.2,0.8,0.2,1);font-family:'Public Sans Variable',system-ui,sans-serif;font-variant-numeric:tabular-nums;background:#fff;color:#14304a;border-color:#b4c7d3;} .ds-btn-secondary:hover{background:#e5eff5;border-color:#5d7387;} .ds-btn-secondary:active{background:#cfe2ec;} .ds-btn-secondary:focus-visible{outline:2px solid #a3195b;outline-offset:2px;}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Low-weight magenta action inside a panel, e.g. Add stock.",
+      "html": "<button class=\"ds-btn-ghost\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M5 12h14M12 5v14\"/></svg>Add stock</button>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 14px;border:1px solid transparent;border-radius:6px;font-size:14px;font-weight:600;cursor:pointer;transition:background-color 150ms cubic-bezier(0.2,0.8,0.2,1),border-color 150ms cubic-bezier(0.2,0.8,0.2,1);font-family:'Public Sans Variable',system-ui,sans-serif;font-variant-numeric:tabular-nums;background:transparent;color:#a3195b;padding:0 10px;} .ds-btn-ghost:hover{background:#f8e4ee;} .ds-btn-ghost:active{background:#f8e4ee;} .ds-btn-ghost:focus-visible{outline:2px solid #a3195b;outline-offset:2px;}"
+    },
+    {
+      "name": "Side Tags",
+      "kind": "chip",
+      "refersTo": "side-sell",
+      "description": "Sell / Buy tag leading each order row; colour always paired with the word.",
+      "html": "<span class=\"ds-side ds-side--sell\">Sell</span> <span class=\"ds-side ds-side--buy\">Buy</span>",
+      "css": ".ds-side{display:inline-block;width:42px;text-align:center;padding:1px 0;border-radius:4px;font-size:12.5px;font-weight:650;font-family:'Public Sans Variable',system-ui,sans-serif;font-variant-numeric:tabular-nums;} .ds-side--sell{background:#fde9e6;color:#b42318;} .ds-side--buy{background:#dcf1e6;color:#0d7446;}"
+    },
+    {
+      "name": "Plan Status Pill",
+      "kind": "chip",
+      "refersTo": "status-pill",
+      "description": "Plan state beside the Orders title.",
+      "html": "<span class=\"ds-status\">5 orders</span> <span class=\"ds-status ds-status--ok\">On target</span>",
+      "css": ".ds-status{display:inline-block;padding:2px 10px;border-radius:999px;background:#f8e4ee;color:#a3195b;font-size:13px;font-weight:600;font-family:'Public Sans Variable',system-ui,sans-serif;font-variant-numeric:tabular-nums;} .ds-status--ok{background:#dcf1e6;color:#0d7446;}"
+    },
+    {
+      "name": "Boxed Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Numeric setting input with unit affix.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field__affix\">$</span><input value=\"0\" inputmode=\"decimal\" aria-label=\"Skip orders under\"></label>",
+      "css": ".ds-field{display:flex;align-items:center;width:128px;border:1px solid #b4c7d3;border-radius:6px;background:#fff;transition:border-color 150ms,box-shadow 150ms;font-family:'Public Sans Variable',system-ui,sans-serif;font-variant-numeric:tabular-nums;} .ds-field:hover{border-color:#5d7387;} .ds-field:focus-within{border-color:#a3195b;box-shadow:0 0 0 3px #f8e4ee;} .ds-field__affix{padding-left:8px;color:#5d7387;font-size:14px;} .ds-field input{flex:1;min-width:0;height:34px;padding:0 8px;border:0;background:transparent;color:#14304a;font:inherit;font-size:15px;text-align:right;outline:none;}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "custom",
+      "refersTo": "segmented-track",
+      "description": "Two-way lot choice in Settings.",
+      "html": "<div class=\"ds-seg\"><label><input type=\"radio\" name=\"ds-lot\" checked><span>Whole shares</span></label><label><input type=\"radio\" name=\"ds-lot\"><span>Fractions</span></label></div>",
+      "css": ".ds-seg{display:grid;grid-template-columns:1fr 1fr;width:320px;padding:3px;border-radius:6px;background:#e5eff5;font-family:'Public Sans Variable',system-ui,sans-serif;font-variant-numeric:tabular-nums;} .ds-seg input{position:absolute;opacity:0;} .ds-seg span{display:grid;place-items:center;height:32px;border-radius:4px;font-size:14px;font-weight:600;color:#4a6278;cursor:pointer;transition:background-color 150ms,color 150ms;} .ds-seg span:hover{color:#14304a;} .ds-seg input:checked+span{background:#fff;color:#14304a;box-shadow:0 1px 3px rgba(20,48,74,0.16);} .ds-seg input:focus-visible+span{outline:2px solid #a3195b;outline-offset:2px;}"
+    },
+    {
+      "name": "Waterline Chart",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "Signature: drift bars above and below the target line, magenta after-orders marks.",
+      "html": "<figure class=\"ds-wl\"><div class=\"ds-wl__row\"><div class=\"ds-wl__col\"><div class=\"ds-wl__up\"></div><div class=\"ds-wl__down\"><i class=\"ds-bar ds-bar--under\" style=\"height:28px\"></i></div><b><i style=\"background:#2E5E8C\"></i>AAPL</b><small>−7.42</small></div><div class=\"ds-wl__col\"><div class=\"ds-wl__up\"><i class=\"ds-bar ds-bar--over\" style=\"height:70px\"></i></div><div class=\"ds-wl__down\"></div><b><i style=\"background:#B26B00\"></i>META</b><small>+18.50</small></div><div class=\"ds-wl__col\"><div class=\"ds-wl__up\"><i class=\"ds-bar ds-bar--over\" style=\"height:22px\"></i></div><div class=\"ds-wl__down\"></div><b>Cash</b><small>+7.07</small></div></div></figure>",
+      "css": ".ds-wl{margin:0;width:360px;padding:16px 20px 14px;border:1px solid #b4c7d3;border-radius:6px;background:#fff;color:#14304a;font-family:'Public Sans Variable',system-ui,sans-serif;font-variant-numeric:tabular-nums;} .ds-wl__row{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;position:relative;} .ds-wl__row::before{content:\"\";position:absolute;left:0;right:0;top:84px;border-top:1.5px solid #14304a;z-index:1;} .ds-wl__col{display:grid;grid-template-rows:84px 84px auto auto;justify-items:center;font-size:12.5px;transition:opacity 150ms;} .ds-wl__row:hover .ds-wl__col:not(:hover){opacity:0.35;} .ds-wl__up,.ds-wl__down{position:relative;width:100%;} .ds-wl__down{background:repeating-linear-gradient(to bottom,transparent 0 20px,rgba(20,48,74,0.07) 20px 21px),linear-gradient(to bottom,#e5eff5,#cfe2ec);} .ds-bar{position:absolute;left:50%;width:40px;translate:-50% 0;} .ds-bar--over{bottom:0;background:#d9534a;border-radius:3px 3px 0 0;box-shadow:0 2px 0 -0.5px #fff,0 3px 0 0 #a3195b;} .ds-bar--under{top:0;background:#2f9466;border-radius:0 0 3px 3px;} .ds-wl__col b{display:flex;align-items:center;gap:5px;padding-top:8px;font-weight:650;} .ds-wl__col b i{width:8px;height:8px;border-radius:50%;} .ds-wl__col small{font-size:12.5px;color:#4a6278;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Trim Chart",
+    "overview": "Rebalancing is trimming a boat back to its waterline. The screen is a nautical chart printed on white paper: navy chart ink for text and rules, pale water tints below the line, port red for what sits too high, starboard green for what sits too low, and chart magenta for the marks the navigator adds (actions, selection, where the orders will leave each stock).\n\nIt is a working instrument, not a dashboard. Numbers are the voice: tabular, exact, never decorated. It refuses the dark trading terminal and the grey fintech card grid.",
+    "keyCharacteristics": [
+      "White ground, white panels, 1px hairline borders, no panel shadows.",
+      "Red and green mean only over/sell and under/buy, always with a sign or a word.",
+      "One fixed ink per stock, shared by chart and table.",
+      "Tabular numerals everywhere."
+    ],
+    "rules": [
+      {
+        "name": "The Port and Starboard Rule",
+        "body": "Red means over or sell, green means under or buy, nothing else; every red or green value also carries a sign (+18.50 / −7.42) or a word (Sell / Buy).",
+        "section": "colors"
+      },
+      {
+        "name": "The Magenta Overprint Rule",
+        "body": "Magenta is for what the user does or what the plan will do; it never encodes a data state.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Stock, One Ink Rule",
+        "body": "A stock's swatch dot is the same in the chart label and the table row, fixed by position.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flat Chart Rule",
+        "body": "A panel never gets a shadow; if it needs separation, it gets a hairline.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep the ground and panels #ffffff and separate panels with a 1px #b4c7d3 hairline.",
+      "**Do** pair every port or starboard colour with a sign or a word.",
+      "**Do** take each stock's colour from `swatch()` so chart and table agree.",
+      "**Do** keep bar lengths on one linear scale per chart.",
+      "**Do** honour reduced motion: transitions and the spinner drop to 0ms."
+    ],
+    "donts": [
+      "**Don't** add shadows to panels or cards; only the floating menu lifts.",
+      "**Don't** use magenta for gains, losses or any data state.",
+      "**Don't** use red or green for decoration, brand or stock swatches.",
+      "**Don't** darken the working surface; navy ink belongs to text, the waterline and the top bar band only.",
+      "**Don't** set proportional (non-tabular) figures in any numeric column."
+    ]
+  }
+}
